@@ -38,3 +38,5 @@
 ## Deployment
 - [ ] Create checkpoint before final delivery
 - [ ] Test on staging environment
+
+- [x] Create or verify the ArcaVault index.html entry file
